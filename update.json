@@ -1,8 +1,8 @@
 {
-  "versionCode": 110,
-  "versionName": "1.1",
-  "apk": "privaatsaal-1.1.apk",
-  "sha256": "98cae49a0daec2df02aa2f0136773424ed362a0ef3b0e2e3cccf306b772ae555",
-  "size": 8536785,
-  "notes": "Changing home photos, new time and weather, own YouTube and Apple TV icons, centred sharing steps"
+  "versionCode": 120,
+  "versionName": "1.2",
+  "apk": "privaatsaal-1.2.apk",
+  "sha256": "6a9513a5e409b54fe6972f7cf49c0e8b598fea1c0f2cddde7a147c1e53c30e5e",
+  "size": 8540881,
+  "notes": "The apps' own YouTube and Apple TV logos, clearer staff screens, the Wi-Fi check explains a hidden network name, a different home photo first each day"
 }

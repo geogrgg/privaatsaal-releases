@@ -5,5 +5,6 @@ file whose SHA-256 matches it and whose signature matches the installed app; sta
 
 | Version | File | Notes |
 | --- | --- | --- |
+| 1.2 (120) | `privaatsaal-1.2.apk` | The apps' own YouTube and Apple TV logos, clearer staff screens, hidden Wi-Fi name explained |
 | 1.1 (110) | `privaatsaal-1.1.apk` | Changing home photos, new time and weather, own app icons, centred sharing steps |
 | 1.0 (100) | `privaatsaal-1.0.apk` | First release |
