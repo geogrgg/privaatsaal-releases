@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
-  "versionName": "1.2.1",
-  "apk": "privaatsaal-1.2.1.apk",
-  "sha256": "b6e8b5ba6ae46696abc635885ea277a7dc1da029bd6b701a43cfd6d124fdb563",
+  "versionCode": 130,
+  "versionName": "1.3",
+  "apk": "privaatsaal-1.3.apk",
+  "sha256": "656b6f0029243f503c237492feb4a9aae60c1c02e7f41b327303d128aa905469",
   "size": 8540881,
-  "notes": "The apps' own YouTube and Apple TV logos, clearer staff screens, the Wi-Fi check explains a hidden network name, a different home photo first each day, PIN wait fix"
+  "notes": "The apps' own YouTube and Apple TV logos on the original tiles, new time and weather for BOA, the moon at night, a clearer first start"
 }
