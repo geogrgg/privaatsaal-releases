@@ -1,8 +1,8 @@
 {
-  "versionCode": 130,
-  "versionName": "1.3",
-  "apk": "privaatsaal-1.3.apk",
-  "sha256": "656b6f0029243f503c237492feb4a9aae60c1c02e7f41b327303d128aa905469",
-  "size": 8540881,
-  "notes": "The apps' own YouTube and Apple TV logos on the original tiles, new time and weather for BOA, the moon at night, a clearer first start"
+  "versionCode": 140,
+  "versionName": "1.4",
+  "apk": "privaatsaal-1.4.apk",
+  "sha256": "a861f472f19f325acb894172af993c2018c8b05c054b9af077e31d7bda72784d",
+  "size": 8565457,
+  "notes": "Remote control from the BOA Backroom with a picture of the screen (off until switched on in Owner settings)"
 }
